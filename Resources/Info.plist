@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Tether</string>
+	<key>CFBundleExecutable</key>
+	<string>Tether</string>
+	<key>CFBundleIconFile</key>
+	<string>Tether</string>
+	<key>CFBundleIdentifier</key>
+	<string>dev.tether.app</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Tether</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.6</string>
+	<key>CFBundleVersion</key>
+	<string>7</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>27.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Tether reads the current tab's address in your browser to tell what you are working on, and runs a command in Terminal when you want to see it there.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Tether uses Bluetooth to connect to your Tether ring.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Tether uses names from your contacts so reminders say who they're about.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Tether listens only while you talk to it, to do what you say. Your voice stays on this Mac.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Tether adds reminders for things you promise or are asked to do.</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Tether reads the text in your active window to keep you on task. That stays on this Mac. If you connect Claude, it also sees the window when you ask about it.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Tether turns what you say into words on this Mac.</string>
+</dict>
+</plist>
