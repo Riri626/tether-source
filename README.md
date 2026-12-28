@@ -24,4 +24,4 @@ With an Apple Development certificate, macOS keeps the permissions you gave it b
 
 ## About this copy
 
-This is a snapshot of the app's code. The tests, website and release tools aren't included. There's no license yet, so please ask before reusing it.
+This is a snapshot of the app's code. The tests, website and release tools aren't included. Licensed under MIT.
